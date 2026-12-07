@@ -1,5 +1,5 @@
-from flask import Flask, render_template, request, jsonify
 import pytesseract
+from flask import Flask, jsonify, render_template, request
 from PIL import Image
 
 app = Flask(__name__)
